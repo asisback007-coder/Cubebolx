@@ -1,0 +1,43 @@
+# Python bytecode and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Packaging output
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Test/analysis caches and reports
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Native build products
+/target/
+/rust/target/
+*.so
+*.dylib
+*.dll
+*.pyd
+
+# Local user data, model state, and generated benchmark output
+# Small deliberate fixtures belong under tests/fixtures instead.
+/datasets/
+/checkpoints/
+/artifacts/
+/benchmarks/results/
+
+# Local secrets and OS/editor files
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+*.swp
