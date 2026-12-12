@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "purpose": "local_synthetic_pilot_pipeline_demonstration_only",
+  "dataset_inventory_sha256": "71599e35bd15c5f8a25c0926644d165fcfe13f1f195ca7b68b21607dda6b27ac",
+  "model": {
+    "vocab_size": 384,
+    "context_length": 32,
+    "width": 32,
+    "heads": 4,
+    "layers": 1,
+    "ff_multiplier": 2,
+    "dtype": "float32",
+    "seed": 1234
+  },
+  "optimizer": {
+    "lr": 0.003,
+    "beta1": 0.9,
+    "beta2": 0.999,
+    "eps": 1e-8
+  },
+  "training": {
+    "steps": 200,
+    "batch_size": 4,
+    "seed": 4321,
+    "clip_norm": 1.0,
+    "evaluate_every": 50,
+    "restart_at_step": 100,
+    "wall_time_limit_seconds": 120
+  },
+  "generation": {
+    "max_new_tokens": 48,
+    "temperature": 0.0,
+    "seed": 9876
+  }
+}

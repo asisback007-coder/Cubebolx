@@ -1,0 +1,190 @@
+{
+  "additional_corpus_training": false,
+  "disclosure_review": {
+    "exact_private_message_match_scan": {
+      "matches": 0,
+      "messages_at_least_80_codepoints": 276
+    },
+    "heuristic_credential_indicator_review": "Only a header-only privacy-unit-test fixture; no unresolved high-confidence indicator in the examined patterns.",
+    "limitation": "Not a comprehensive privacy/security audit or blanket legal clearance.",
+    "no_staged_dataset_checkpoint_archive_or_jsonl_payloads": true
+  },
+  "engine_and_study_code_sha256": "c7cfac535816aa91c10f1c47362e689f2dd3bc4c849797fea51e33761536488d",
+  "frozen_model_implementation_unchanged": true,
+  "limitations": [
+    "One Linux/CPython/NumPy environment.",
+    "Portable profile does not claim execution of the 20 private-data integration tests.",
+    "No native/GPU/backend parity or performance result.",
+    "Software tests and package installation are not language capability or competitor benchmarks.",
+    "Historical per-example evidence and model artifacts remain local, so historical model experiments are not fully independently reproducible from this public checkout."
+  ],
+  "missing_private_data_guard": {
+    "command": "python -m pytest -q -p no:cacheprovider --local-pilot --collect-only",
+    "exit_code": 4,
+    "expected_exit_code": 4,
+    "stderr": "ERROR: --local-pilot requires the preserved owner-local data/manifests/output_inventory.json. No data is downloaded or substituted. Use the default portable profile in a public checkout.\n\n",
+    "stdout": ""
+  },
+  "new_data_collection": false,
+  "new_public_artifact_license_assigned": false,
+  "owner_local_checkout": {
+    "availability": "This check required owner-local data that is not published in the PR.",
+    "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -m pytest -q -p no:cacheprovider --local-pilot",
+    "dependency_check": {
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "No broken requirements found.\n"
+    },
+    "exit_code": 0,
+    "profile": "portable_and_all_local_pilot_integration",
+    "stderr": "",
+    "stdout": "............................................................ [ 24%]\n.............................................. [ 43%]\n........................................................................ [ 73%]\n...............................................................          [100%]\n--------------------------------- Test profile ---------------------------------\nOwner-local profile: portable tests plus local-pilot integration tests.\n241 passed, 110 subtests passed in 8.15s\n",
+    "summary": {
+      "passed": 241,
+      "seconds": 8.15,
+      "subtests_passed": 110
+    }
+  },
+  "preservation": {
+    "backups_retained_locally": true,
+    "existing_assertion_methods_preserved_in_modified_test_files": 35,
+    "original_data_files_byte_identical": 99,
+    "original_snapshot_files_byte_identical": 33
+  },
+  "release_fixes": [
+    "Replaced the worker software-fixture test dependency on a private train-fitted tokenizer with deterministic original alphabet-pair fixtures.",
+    "Separated six portable adapter checks from five private-source adapter checks; all original assertions retained.",
+    "Added an explicit reported 20-test local-pilot profile and four subprocess tests for selection/fail-closed behavior.",
+    "Replaced public README navigation with the reviewed shipped documentation."
+  ],
+  "schema_version": 1,
+  "scope": "Executed verification of the conservative source/test/configuration/documentation PR. Local datasets, weights, trained tokenizers and content-bearing logs excluded.",
+  "source_input_file_sha256_excluding_this_summary": {
+    ".gitignore": "889a7a55e88407e58d03c7fa73e0423b667751621ccccb5371737bcdcf7651aa",
+    "README.md": "2e537b80d1d3527bc15c254723aef23b48786f3e943c28b10941aa2e81dc72e5",
+    "benchmarks/numpy_baseline.py": "e6dca66a8f9221693e0ca6443142255e0d4baa0c1e3d9ecdbcf89a7b754b70d0",
+    "configs/improvement_study.json": "fe389b033d49d9004962611d29d6294040550937d418a768eec23d973dcd9494",
+    "configs/tiny_pilot_demo.json": "910c7bd702f89179275965db944ee2eff01d60e650230cce82bd2a97fb319d7a",
+    "docs/public/IMPLEMENTATION.md": "a9f1b49231ee87c2f5a62f9f477d04fcacce12972b15e2b912b5d7c52d7229f5",
+    "docs/public/STATUS.md": "f1431ca8cf0b03af15f8b045d8b1c68853dc53d491d2b3bd2a2f52a0ec9851a4",
+    "docs/public/TESTING.md": "47c543f18951e63d91d6f8384e0817d4441a0784c689f918dacfce2e213a2cf5",
+    "pyproject.toml": "1bcb35c95018cd4f45c5dc4d01998b723005c069bc3d63a292e00ecde2026fcf",
+    "python/ai_engine/__init__.py": "7e45f3dd76bb32843ca45d9ffa4607adbdab1a3769ce2885b61a1196956535a5",
+    "python/ai_engine/data/__init__.py": "3d4c6c2500cf823a2ad11d8df02c0e045ffb7849e65c04d8d9dc78f43c404811",
+    "python/ai_engine/data/batches.py": "c26a087a21f77011abeea00baed2cd7de60b156438f0a62748b186b24a596b63",
+    "python/ai_engine/data/objectives.py": "7150122c97a0e1642f3d230353f9ebb2b259483a12d448de0affd5fff9a39106",
+    "python/ai_engine/data/pilot.py": "46341153d667619155ff01039de6ac7c2d0bda1af6948ef5f01adaf236c62b2c",
+    "python/ai_engine/inference/__init__.py": "b7a2f0e484b14222ebdd3042716d724f933b6997eaee2cfd2b86d80b1acc035a",
+    "python/ai_engine/inference/generation.py": "ca6fcca2dd3813f32e8d6c91125f4608aec20fe34a8baccb487f41aba15bd764",
+    "python/ai_engine/inference/sampling.py": "1cf415433e94891e61204ff35384f68f0329d0565e307c2d4a4d2fbae6bc68b1",
+    "python/ai_engine/math/__init__.py": "10e8e21efba6c86dcfac585fba5acc5c2bc09d8c8a6bbbc59198ce49b99c19e2",
+    "python/ai_engine/math/ops.py": "dd40a4b8ae9c078f6c0475960f050fc39f35cb80d977ace7217b14a52b2cf449",
+    "python/ai_engine/neural/__init__.py": "4ccda2189cc88e874e9aca5bcc19b07f98e0737ceaee0a243dfb3d2676f919df",
+    "python/ai_engine/neural/attention.py": "db0d54e5f41cdc5ea81f0ba54f92619b30059f61c1cd5a41e017ccc83336a210",
+    "python/ai_engine/neural/base.py": "cd0347a630dd431e3bdd1c2e89c6b938923fa5ba2883973858407f7e60d7f842",
+    "python/ai_engine/neural/embedding.py": "a5e3941c6830cae8e757ff870bd1f337d66d579ffbd8249593ffa6a300c7ec43",
+    "python/ai_engine/neural/gradients.py": "07ce1be3bbfc572a99fd5284eef06006779d0cbae8fbe1e34c2535ae061d828b",
+    "python/ai_engine/neural/layers.py": "5f406313d047879a5b01972596b1f3db739b49fa1875e2e51e0a76d396300634",
+    "python/ai_engine/neural/normalization.py": "3332372c0b840f512b5055a8ccddcef18caed3aea635291fc40a162d914625de",
+    "python/ai_engine/neural/transformer.py": "8bf9b72806528ba408f10daf5de286d0425798d549def98c883ec84698f8b7b5",
+    "python/ai_engine/storage/__init__.py": "7eb212d029ed739bfd4db973441d5485652a9fc04f43b048bdd4f9f8ff93b370",
+    "python/ai_engine/storage/checkpoint.py": "3c940b271452baebce5f7e3c9c2526925ee53cbe15b67f6d72ea7d5165308033",
+    "python/ai_engine/storage/jsonio.py": "6c9306a6140392597b2d66ebf9648864850e27bb25c66f4483544a9e430efa4d",
+    "python/ai_engine/tokenizer/__init__.py": "28f16ca1ae00f7dbf88463c1741f8128b7bee6d083e92a034cd5c7014f57da0e",
+    "python/ai_engine/tokenizer/byte_bpe.py": "e5ced938874079bccfdc3c4bd3ad1a03fa5ed64ceb1acc827b239ae294891481",
+    "python/ai_engine/training/__init__.py": "377059369a9ff356cc73a93b5fbd8a06c4ff484ed72eabbe2ed60aa78e466905",
+    "python/ai_engine/training/evaluation.py": "95b30677d865da9d0d8736b80c0d4033ee989c77d3da7e06e6bbced6d4eff0b5",
+    "python/ai_engine/training/losses.py": "ee3a9f8482f0ce0eff91b38aefc773c60b2df4f0daea811305541873d233dc59",
+    "python/ai_engine/training/optimizers.py": "3681659fd92f04a5979b156d0d42d4a783e70a89a50733f5e31ae2bf0bea053a",
+    "python/ai_engine/training/schedules.py": "58c412c3b0cf75cac70bf384ac69a4fb276bf60214abb2a7833f405a25fe685e",
+    "python/ai_engine/training/trainer.py": "087987b7cdd5ed9170a7ba56dd814a89867c9c74d36b01d4bfd314561cc3a250",
+    "tests/conftest.py": "13a77c0fd8b4d9a5576cdecda7a33d49a7872b2a702d9bce21ab476888082a68",
+    "tests/test_accumulated_training.py": "5f5d8f197718d605a3b64679a902772a67826f2045dadb7f6ec1d5128312156d",
+    "tests/test_assistant_objective.py": "6b9622a86d854a3381d22fb8f577a58460eab20beddddd4dd82453eddc03db25",
+    "tests/test_data_prep_adapters.py": "9c598ec525224489d4d833412fe8e878d66770586b95fc327b0311a8397b7ef1",
+    "tests/test_data_prep_collect.py": "341baada7181acf7d12339e3b581944227e22897e21ea5011d273a8becf05f2d",
+    "tests/test_data_prep_common.py": "d5159dbf96d5b85d437ddf4b849dbd5acf4fca771b708d7807b4c037bda998c2",
+    "tests/test_data_prep_grouping.py": "cdb0332399bf38ddd36b8322d7a565a84785068ef1e7954c70cb3a625093d6b9",
+    "tests/test_data_prep_pipeline.py": "3d7316f3abf55df8d703cc84887ba5593c03c502c2b02b66dd32704a7dfbaa25",
+    "tests/test_data_prep_validation.py": "b710cfd6e3682988052696b48104aeff9ba61d39f1cc92a60b1131d1d6dfc241",
+    "tests/test_experiment_gates.py": "f9f2d5ada2efcd723b5c849a14943c61590f36221a4a8e1c3412a961191d70ce",
+    "tests/test_improvement_study.py": "89a5074b60561a58800ce5bd9681aa8d8937b6d71b2ac7033b718783dffc838e",
+    "tests/test_learning_rate_schedules.py": "2797b0590da78405e65b35cd3280382c68cc65b8fdcb60f0ebd8a3808b509698",
+    "tests/test_losses_optimizers.py": "0a0629e295cd7e9d32fd2eb4627885f6ed1c10ee8fb332f37f3add0d4c56b643",
+    "tests/test_model_data.py": "271e2b5bb6496d01545e512c2627566a6b87464928bf7517d0d04ea9e74287f2",
+    "tests/test_neural.py": "3e8305cbeb45a06cd273c94952a4eab181774648d5ad2869e7c55d2dacb5a059",
+    "tests/test_nucleus_sampling.py": "6364e6fe15124557dc9c91fd16ee3db6593cf57f7cce6e61b1a0db8babe0cf07",
+    "tests/test_numerics.py": "365ce3de0df978e1ab6e0add6f82f0410e56d29a614810d2a0844ee28ab7ede8",
+    "tests/test_package.py": "9afefd3c5bba6c28ca398615737308217b5f6bdbbcdec673a32c3c3aaececa8d",
+    "tests/test_python_only_engine.py": "6981e7507c12669deb8db384fefc1bf0fb53124be293eea69c0e26ca86b86a13",
+    "tests/test_response_diagnostics.py": "78bf32244f871ba40fd7e78444d4fe4f3d7a28e1702105f251c04ae554b4a676",
+    "tests/test_state_hardening.py": "7e2384d63ec15ef98497aaf6d6371e65cc99b69595c3059507db78bfa1998a28",
+    "tests/test_test_profiles.py": "8aff0bfd3eff42f835fd52ce104806ffe08391279bfd28f1b3fbfb1921c90704",
+    "tests/test_tokenizer.py": "f3acd2eb40e3f9d982dcad9885f55cbd068a75efbd89d20be63683c29340d45a",
+    "tests/test_training_reliability.py": "a2a401a67bf69bdd2158013423e52d42c51dfddef0fe4b3a443610ff8bb5a824",
+    "tests/test_transformer.py": "5b5403896b8dad34948ea2884dd2b2fc0726b405d6b765a095c533ffa6ecfe0e",
+    "tools/data_prep/__init__.py": "0e3bda852cf1822474b1def401f2796099ff22f2279d5bfbbff9374b177f11eb",
+    "tools/data_prep/adapters.py": "43738e405be8ea719b1991444f75cdc47ec841df1eebb552001c9163e6490166",
+    "tools/data_prep/build.py": "3d54855f3aacdce287d055945a79070d257f959640bb247bd6b2151e9230803e",
+    "tools/data_prep/cache.py": "56765766d2d2d16e8c8c78bac9946b4d7e456c72759d4ddd0998c9de024dc603",
+    "tools/data_prep/collect.py": "4cf158752189fc6f5804a5206d614424e27b5bbd054fa9beda8fe2887033c7aa",
+    "tools/data_prep/common.py": "4a413b95a4af8f54c749dab7f1ac6719e7734c2db3a090c66966ae5cda731ac9",
+    "tools/data_prep/reports.py": "9ca002095de10d7f9bedbc351c412e7c965c7ff74c69a44e7cf150a173887878",
+    "tools/data_prep/splitting.py": "4c15a3cbc91a515a44d6db8b895e0d35323e64c28883a65226ea78a10b1a1307",
+    "tools/data_prep/validation.py": "944a2fd94b990a55cfe15d00c691cb17f412bab089b619ce059310fc332a3900",
+    "tools/evaluate_pilot_responses.py": "18db32229f822d6566502a51e5f4c67d49db24bb48f72be2230c223e9fe963a2",
+    "tools/improvement/__init__.py": "e7ade20f1a4729f5f50644bdd88b059e8269eee19ba61f22261310d13f2ee7f3",
+    "tools/improvement/configuration.py": "bb8a7cadf027dd16eeb96840d91ca41b96b420a0cbef26288b26d00e55713641",
+    "tools/improvement/profiling.py": "66c5e038f27c1aed4018fd519a6c8af1dcd244c9b0d699ea7cb1567c6f7e567e",
+    "tools/improvement/responses.py": "09d577052c9edc75243b7b26cd86d619563eeec1b4fa9755a66ef3d2c5b9d6e5",
+    "tools/improvement/runtime.py": "fc4fdde9ee5cbe04d8189fcfff11cdedbb6f05261946c222e7afeeab50c8eeed",
+    "tools/improvement/study.py": "d570d9cea0ae480f0288589498cfd3dda8489585ce1da099723e4f3b4d34dffd",
+    "tools/improvement/tokenizers.py": "944281db2b8ecbbb0f19892936e7b3b72dcc40b7a687d569e2aae41bd80434b2",
+    "tools/improvement/worker.py": "9944bbae3409c5675d5f02cff314a98641e1cab8b34f425ea22ecf0257156b2a",
+    "tools/model_experiment.py": "33eb2f695fa4855ad8e0b3ecd4b2cf23fc7fa4ddd0d3cdb84048dd7682905fb2",
+    "tools/verify_model_gradients.py": "ba691bbddefa308c4eb973c55dbfbc14d79695273b37a4ad26727fec058c8af9"
+  },
+  "source_only_export": {
+    "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 python -m pytest -q -p no:cacheprovider",
+    "dependency_check": {
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "No broken requirements found.\n"
+    },
+    "exit_code": 0,
+    "isolation_probe": {
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "Isolated staged source import; no private artifact trees; frozen engine identity matches\n"
+    },
+    "profile": "portable",
+    "stderr": "",
+    "stdout": "....................................................... [ 24%]\n.............................................. [ 45%]\n........................................................................ [ 78%]\n................................................                         [100%]\n--------------------------------- Test profile ---------------------------------\nPortable profile: 20 local-pilot tests deselected; they were NOT executed or counted as passed. Use --local-pilot only with the preserved local artifacts.\n221 passed, 20 deselected, 43 subtests passed in 3.10s\n",
+    "summary": {
+      "deselected_local_integration": 20,
+      "passed": 221,
+      "seconds": 3.1,
+      "subtests_passed": 43
+    }
+  },
+  "versions": {
+    "numpy": "2.4.6",
+    "pytest": "9.2.0",
+    "python": "3.11.2"
+  },
+  "wheel": {
+    "isolated_install_check": {
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "{\"installed_version\": \"0.1.0.dev0\", \"isolated_wheel_import\": true, \"logits_shape\": [1, 3, 9], \"finite_loss_and_gradient\": true, \"optimizer_updates\": 0}\n"
+    },
+    "no_dataset_checkpoint_or_log_payloads": true,
+    "original_engine_modules_byte_matched": 29,
+    "publicly_uploaded": false,
+    "script": "import json, importlib.metadata as md\nimport numpy as np\nimport ai_engine\nfrom ai_engine.neural.transformer import LMConfig, TransformerLM\nfrom ai_engine.training.losses import token_loss\nassert \"site-packages\" in ai_engine.__file__\nassert ai_engine.__version__ == md.version(\"cubebolx-ai-engine\")\nx = np.array([[1,2,3]], dtype=np.int64)\nmodel = TransformerLM(LMConfig(9, context_length=3, width=4, heads=2, seed=17))\ny = model.forward(x)\nloss, gradient = token_loss(y, x, np.ones_like(x, dtype=bool))\nassert y.shape == (1,3,9) and np.isfinite(loss) and np.isfinite(gradient).all()\nassert all(module.state == \"idle\" for module in model.modules())\nprint(json.dumps({\"installed_version\":ai_engine.__version__,\"isolated_wheel_import\":True,\"logits_shape\":list(y.shape),\"finite_loss_and_gradient\":True,\"optimizer_updates\":0}))\n",
+    "status": "passed",
+    "wheel_bytes": 43279,
+    "wheel_members": 33,
+    "wheel_sha256": "39f48ca3b78f1c7b27e50a29739bd5e229e80b53ba7239d4284ccdb000353919"
+  }
+}
